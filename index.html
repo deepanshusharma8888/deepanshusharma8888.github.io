@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoPoster – scheduled posting to my own YouTube and Instagram accounts</title>
+<meta name="description" content="AutoPoster is a private desktop tool that uploads and schedules the owner's own short videos to the owner's own YouTube channels and Instagram accounts.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="./">AutoPoster</a>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>AutoPoster</h1>
+  <p class="lead">A private desktop tool that posts my own short videos to my own YouTube channels and Instagram accounts on a fixed daily schedule.</p>
+
+  <div class="card">
+    <strong>Who it is for:</strong> AutoPoster is used only by its owner, Deepanshu, to manage the owner's own channels and accounts. It is not sold, offered to the public, or used to access anyone else's account.
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Reads videos, titles, descriptions, captions and thumbnails from folders on the owner's own Windows laptop.</li>
+    <li>At the times the owner sets (for example 8:00, 12:00, 16:00 and 20:00 IST), uploads the next video in each series to the matching YouTube channel or Instagram account.</li>
+    <li>Shows a local dashboard (only on the owner's laptop) with the queue for each account, what was posted, and any errors.</li>
+    <li>Has a practice mode in which nothing is posted, so every schedule can be checked first.</li>
+  </ul>
+
+  <h2>How it uses YouTube API Services</h2>
+  <p>AutoPoster uses YouTube API Services (the YouTube Data API) only to upload videos to the owner's channels (<code>videos.insert</code>), set their custom thumbnails (<code>thumbnails.set</code>), optionally add them to one of the owner's playlists (<code>playlistItems.insert</code>) and read the owner's own channel name (<code>channels.list</code>) so the dashboard can show which channel is connected. The owner signs in with Google's own consent screen and can revoke access at any time. By using AutoPoster you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+
+  <h2>How it uses Instagram</h2>
+  <p>AutoPoster uses Meta's Instagram Graph API only to publish reels to the owner's own Instagram professional accounts.</p>
+
+  <h2>Your data</h2>
+  <p>Sign-in tokens and posting history stay on the owner's laptop. AutoPoster has no server, no user database, no ads and no analytics. Read the full <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Deepanshu · <a href="mailto:deepanshukaushik143.8@gmail.com">deepanshukaushik143.8@gmail.com</a></p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+  <span>© 2026 AutoPoster</span>
+</footer>
+</body>
+</html>
